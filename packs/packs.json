@@ -1,0 +1,11 @@
+{
+ "packs": [
+  {
+   "id": "renault-clio-4-blanc",
+   "nom": "Renault Clio 4 blanche",
+   "version": "2",
+   "zip": "https://raw.githubusercontent.com/Babouchedev/mises-a-jour/main/packs/renault-clio-4-blanc.zip",
+   "notes": "Roues avant corrigées, phares nets"
+  }
+ ]
+}
