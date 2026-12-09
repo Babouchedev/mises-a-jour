@@ -1,6 +1,6 @@
 {
- "versionCode": 493575,
+ "versionCode": 493576,
  "versionName": "0.2",
  "apk": "https://raw.githubusercontent.com/Babouchedev/mises-a-jour/main/clio.apk",
- "notes": "Écran Apprentissage (portes, ceintures, feux) dans Réglages"
+ "notes": "Écran Apprentissage : la Clio apprend portes, ceintures, frein à main, marche arrière, feux"
 }
